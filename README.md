@@ -1,33 +1,56 @@
+# Hi, I'm Mohamed Irfanullah 👋
 
+**Full Stack Developer | Node.js · NestJS · Next.js · Job Queues · LLM Agents**
 
+Full Stack Developer with about 2 years of experience building REST and GraphQL APIs for B2B supply chain systems. I work with job queues (BullMQ/Redis), concurrency control, relational data modeling, AWS and Docker, and I build reliable infrastructure for LLM agents.
 
+📍 India · ✉️ [mohamedirfan1720@gmail.com](mailto:mohamedirfan1720@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mdirfanul) · 🐦 [X](https://www.x.com/Muhmdirfan3)
 
+---
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)I'm Mohamed Irfanullah M
-============================================================================================================================================
+## 🚀 Featured projects
 
-Full Stack WebDeveloper
------------------------
+### [agent-relay](https://github.com/MdIrfan-ul/agent-relay): crash-resilient runtime for LLM agents
+*NestJS · TypeScript · BullMQ · PostgreSQL · Docker* · [Demo](https://www.youtube.com/watch?v=wmGrHbZglVQ)
 
-I've been learning to code for 3years and I'm Intrested in Web Developement and WebTechnologies
+- Checkpoints every LLM and tool call in Postgres, so a crashed run resumes from its last saved step on another worker instead of restarting.
+- Idempotent tool execution and fenced writes. In a 200-run chaos test with 177 worker kills, every run completed with zero duplicate side effects and exact token accounting.
+- Control experiments show why each safeguard matters: without idempotency keys, 15% of runs duplicated side effects; without fencing, a paused worker miscounted tokens on 8 of 20 runs.
+- Includes retries with backoff, dead-lettering, cancellation, and a reconciler for orphaned runs.
 
-* 🌍  I'm based in India
-* ✉️  You can contact me at [mohamedirfan1720@gmail.com](mailto:mohamedirfan1720@gmail.com)
-* 🚀  I'm currently working on [Projects based on MERN STACK](http://github.com/MdIrfan-ul/)
-* 🧠  I'm learning React.js
-* 🤝  I'm open to collaborating on Intresting projects
-* ⚡  I'm learning to code and I'm open to receiving advice.
+### [TaskFlow AI](https://github.com/MdIrfan-ul/task_flow): full-stack project management app
+*Next.js · NestJS · MySQL · Sequelize · OpenAI API*
 
-### Skills
+- Monorepo with a NestJS REST API and a Next.js (App Router, TypeScript, Tailwind CSS) frontend.
+- Google/GitHub OAuth and JWT auth with refresh-token rotation (httpOnly cookies), bcrypt hashing and role-based workspace access.
+- OpenAI-powered prompt pipeline that turns a task title into a structured task breakdown.
+- Drag-and-drop Kanban board (dnd-kit) with a dashboard and workspace/project pages.
 
+## 💼 Experience
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" alt="NestJS" title="NestJS" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="Amazon Web Services" title="Amazon Web Services" width="36" height="36" /></a>
-</p>
+**Software Engineer, OzziTech** · Chennai · Dec 2025 – Present
+- Built a real-time operations dashboard with Next.js and Server-Sent Events to stream live order and delivery updates.
+- Built order and delivery management on BullMQ and Redis and resolved concurrency issues in order processing.
+- Optimized Sequelize/MySQL data models and removed N+1 queries in large-scale transaction systems.
+- Implemented AWS S3 document storage and AWS SNS event-driven alerts for supply chain workflows.
 
-### Socials
+**Associate Software Engineer, GlobeWebizze** · Chennai · Nov 2024 – Dec 2025
+- Built the initial REST and GraphQL APIs for B2B supply chain workflows between multiple partners.
+- Modeled MySQL schemas with Sequelize for high-volume transaction data.
+- Delivered WebSocket-based live shipment tracking, giving partners real-time visibility into order status.
 
-<p align="left"> 
-  <a href="https://www.github.com/MdIrfan-ul" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> 
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a>
-  <a href="https://www.linkedin.com/in/mdirfanul" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/Muhmdirfan3" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+## 🛠️ Tech stack
+
+| | |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python |
+| **Backend** | Node.js, Express, NestJS, GraphQL, WebSockets |
+| **Frontend** | React, Next.js, React Native, Tailwind CSS |
+| **Databases & Queues** | MySQL, PostgreSQL, MongoDB, Redis, BullMQ, Sequelize, TypeORM |
+| **Cloud & DevOps** | AWS (S3, SNS, EC2), Docker, Docker Compose |
+| **AI** | LLM APIs (OpenAI and OpenAI-compatible), tool calling, agent workflows, prompt engineering |
+| **Concepts** | Concurrency control, idempotency, fault tolerance, chaos testing, system design (LLD) |
+
+## 🎓 Education
+
+BCA, Jamal Mohamed College, Tiruchirappalli (2020 – 2023) ·
