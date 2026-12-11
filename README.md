@@ -10,7 +10,7 @@ Full Stack Developer with about 2 years of experience building REST and GraphQL 
 
 ## 🚀 Featured projects
 
-### [agent-relay](https://github.com/MdIrfan-ul/agent-relay): crash-resilient runtime for LLM agents
+### [Agent-relay](https://github.com/MdIrfan-ul/agent-relay): crash-resilient runtime for LLM agents
 *NestJS · TypeScript · BullMQ · PostgreSQL · Docker* · [Demo](https://www.youtube.com/watch?v=wmGrHbZglVQ)
 
 - Checkpoints every LLM and tool call in Postgres, so a crashed run resumes from its last saved step on another worker instead of restarting.
